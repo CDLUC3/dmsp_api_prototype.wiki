@@ -34,7 +34,7 @@ The API supports the OAuth2 `client_credentials` grant flow. You need to call th
 curl -v -H 'Authorization: Basic BASE64(client_id:client_secret)' / 
         -H 'Content-Type: application/x-www-form-urlencoded' /
         -d 'grant_type=client_credentials&scope=https://auth.dmphub.uc3[env].cdlib.net/[env].read https://auth.dmphub.uc3[env].cdlib.net/[env].write' /
-   https://auth. dmphub.uc3[env].cdlib.net/oauth2/token
+   https://auth.dmphub.uc3[env].cdlib.net/oauth2/token
 ```
 Where `BASE64(client_id:client_secret)` is your client_id and client_secret separated by a colon and encoded as Base64. Here is an example of how to do that in ruby:
 ```
@@ -42,10 +42,10 @@ encoded = Base64.strict_encode64("#{client_id}:#{client_secret}")
 ```
 
 Available Scopes:
-- `https://auth. dmphub.uc3[env].cdlib.net/[env].read`
-- `https://auth. dmphub.uc3[env].cdlib.net/[env].write`
-- `https://auth. dmphub.uc3[env].cdlib.net/[env].delete`
-- `https://auth. dmphub.uc3[env].cdlib.net/[env].upload`
+- `https://auth.dmphub.uc3[env].cdlib.net/[env].read`
+- `https://auth.dmphub.uc3[env].cdlib.net/[env].write`
+- `https://auth.dmphub.uc3[env].cdlib.net/[env].delete`
+- `https://auth.dmphub.uc3[env].cdlib.net/[env].upload`
 
 Once you have a valid access_token, you will need to supply it in the Authorization header. For example: `Authorization: Bearer [token]`
 
