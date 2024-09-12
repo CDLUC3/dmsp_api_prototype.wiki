@@ -141,7 +141,7 @@ Returns the specified DMP ID metadata.
 
 A successful response will include the full DMP ID metadata. Note that if no `version` is specified the latest version will be returned.
 
-See [the DMP ID examples](#full-dmp-metadata) below for an example response.
+See [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example response.
 
 ### POST api.dmphub.uc3[env].cdlib.net/dmps
 
@@ -153,7 +153,7 @@ Registers a new DMP ID.
 
 A successful response will include the full DMP ID metadata. The `dmp_id` entry will contain the newly registered DMP ID.
 
-See [the DMP ID examples](#full-dmp-metadata) below for an example response.
+See [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example response.
 
 ### POST api.dmphub.uc3[env].cdlib.net/dmps/validate
 
@@ -176,7 +176,7 @@ Update the specified DMP ID metadata
 
 A successful response will include the full DMP ID metadata. The `dmphub_versions` array will contain the links to all prior versions.
 
-See [the DMP ID examples](#full-dmp-metadata) below for an example response.
+See [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example response.
 
 ### DELETE api.dmphub.uc3[env].cdlib.net/dmps/{dmp_id}
 
@@ -188,7 +188,7 @@ Tombstone the specified DMP ID
 
 A successful response will include the full DMP ID metadata. 
 
-See [the DMP ID examples](#full-dmp-metadata) below for an example response.
+See [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example response.
 
 [<- Top](#table-of-contents)
 
