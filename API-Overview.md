@@ -25,7 +25,7 @@
 - [Example of DMP JSON Metadata](#examples-of-dmp-json-metadata)
 - [Explanation of DMP JSON Contents](#explanation-of-dmp-json-contents)
 
-You can visit our [OpenAPI specification](https://dmphub.uc3dev.cdlib.net/api-docs) page to explore the API functionality.
+You can visit our [OpenAPI specification](https://dmphub.uc3dev.cdlib.net/api-docs) (aka Swagger) page to explore the API functionality.
 
 # Authorization
 
