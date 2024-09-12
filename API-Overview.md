@@ -128,7 +128,7 @@ A successful response will include the full DMP ID metadata for the latest versi
 
 See above for information on pagination and how to traverse the results.
 
-See [the DMP ID examples](#full-dmp-metadata) below for an example response.
+See [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example response.
 
 ### GET api.dmphub.uc3[env].cdlib.net/dmps/{dmp_id}
 
