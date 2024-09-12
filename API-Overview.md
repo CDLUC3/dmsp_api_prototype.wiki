@@ -148,7 +148,7 @@ See [the DMP ID examples](#explanation-of-dmp-json-contents) below for an exampl
 Registers a new DMP ID.
 
 - Required Scope: `https://api.dmphub.uc3[env].cdlib.net/[env].write`
-- Body: The should contain the DMP ID metadata see [the DMP ID examples](#full-dmp-metadata) below for an example.
+- Body: The should contain the DMP ID metadata see [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example.
 - Successful Response Code: 201
 
 A successful response will include the full DMP ID metadata. The `dmp_id` entry will contain the newly registered DMP ID.
@@ -160,7 +160,7 @@ See [the DMP ID examples](#explanation-of-dmp-json-contents) below for an exampl
 Validates the DMP ID metadata.
 
 - Required Scope: N/A - this endpoint is publicly accessible
-- Body: The should contain the DMP ID metadata see [the DMP ID examples](#full-dmp-metadata) below for an example.
+- Body: The should contain the DMP ID metadata see [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example.
 - Successful Response Code: 200
 
 A successful response will include 'The JSON is valid' in the `items` array. An error will include detailed information about what was wrong with the JSON in the `errors` array
@@ -171,7 +171,7 @@ Update the specified DMP ID metadata
 
 - Required Scope: `https://api.dmphub.uc3[env].cdlib.net/[env].write`
 - Path Param(s): `dmp_id` is the DMP's DMP ID without it's protocol (e.g. `10.12345/ABC123` or `doi.org/10.12345/ABC123`) 
-- Body: The should contain the DMP ID metadata see [the DMP ID examples](#full-dmp-metadata) below for an example.
+- Body: The should contain the DMP ID metadata see [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example.
 - Successful Response Code: 200
 
 A successful response will include the full DMP ID metadata. The `dmphub_versions` array will contain the links to all prior versions.
