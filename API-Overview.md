@@ -128,7 +128,7 @@ A successful response will include the full DMP ID metadata for the latest versi
 
 See above for information on pagination and how to traverse the results.
 
-See [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example response.
+See [the DMP ID examples](#examples-of-dmp-json-metadata) below for an example response.
 
 ### GET api.dmphub.uc3[env].cdlib.net/dmps/{dmp_id}
 
@@ -141,26 +141,26 @@ Returns the specified DMP ID metadata.
 
 A successful response will include the full DMP ID metadata. Note that if no `version` is specified the latest version will be returned.
 
-See [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example response.
+See [the DMP ID examples](#examples-of-dmp-json-metadata) below for an example response.
 
 ### POST api.dmphub.uc3[env].cdlib.net/dmps
 
 Registers a new DMP ID.
 
 - Required Scope: `https://api.dmphub.uc3[env].cdlib.net/[env].write`
-- Body: The should contain the DMP ID metadata see [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example.
+- Body: The should contain the DMP ID metadata see [the DMP ID examples](#examples-of-dmp-json-metadata) below for an example.
 - Successful Response Code: 201
 
 A successful response will include the full DMP ID metadata. The `dmp_id` entry will contain the newly registered DMP ID.
 
-See [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example response.
+See [the DMP ID examples](#examples-of-dmp-json-metadata) below for an example response.
 
 ### POST api.dmphub.uc3[env].cdlib.net/dmps/validate
 
 Validates the DMP ID metadata.
 
 - Required Scope: N/A - this endpoint is publicly accessible
-- Body: The should contain the DMP ID metadata see [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example.
+- Body: The should contain the DMP ID metadata see [the DMP ID examples](#examples-of-dmp-json-metadata) below for an example.
 - Successful Response Code: 200
 
 A successful response will include 'The JSON is valid' in the `items` array. An error will include detailed information about what was wrong with the JSON in the `errors` array
@@ -171,12 +171,12 @@ Update the specified DMP ID metadata
 
 - Required Scope: `https://api.dmphub.uc3[env].cdlib.net/[env].write`
 - Path Param(s): `dmp_id` is the DMP's DMP ID without it's protocol (e.g. `10.12345/ABC123` or `doi.org/10.12345/ABC123`) 
-- Body: The should contain the DMP ID metadata see [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example.
+- Body: The should contain the DMP ID metadata see [the DMP ID examples](#examples-of-dmp-json-metadata) below for an example.
 - Successful Response Code: 200
 
 A successful response will include the full DMP ID metadata. The `dmphub_versions` array will contain the links to all prior versions.
 
-See [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example response.
+See [the DMP ID examples](#examples-of-dmp-json-metadata) below for an example response.
 
 ### DELETE api.dmphub.uc3[env].cdlib.net/dmps/{dmp_id}
 
@@ -188,7 +188,7 @@ Tombstone the specified DMP ID
 
 A successful response will include the full DMP ID metadata. 
 
-See [the DMP ID examples](#explanation-of-dmp-json-contents) below for an example response.
+See [the DMP ID examples](#examples-of-dmp-json-metadata) below for an example response.
 
 [<- Top](#table-of-contents)
 
@@ -355,7 +355,7 @@ Example of the `items` array for a successful response will include the new DOI 
 
 # Examples of DMP JSON metadata
 
-The DMP JSON format this system uses is based on the [RDA Common Metadata Standard](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard) to describe DMP metadata.
+The DMP JSON format this system uses is based on the [RDA Common Metadata Standard](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard) to describe DMP metadata. Note that the DMP Tool does not collect every field here, so some may not be available in some cases.
 
 The following are examples of a minimal and a complete DMP JSON object. 
 
