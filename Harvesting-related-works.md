@@ -3,7 +3,7 @@
 The DMP system maintains a set of Harvesters that run on a weekly basis to harvest information about new related works and grant awards that have occurred in various systems. The Harvesters then attempt to determine if any of those works or grants are related to any known DMPs.
 
 We currently harvest DOIs from:
-- DataCite
+- DataCite, Crossref and OpenAlex
 
 The algorithm that determines if a work is a potential match is fairly complex. 
 - Check for matching ORCIDs, ROR IDs, Crossref Funder Ids and Grant IDs (when they are available)
