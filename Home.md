@@ -2,7 +2,7 @@ The DMSP Prototype - API repository hosts the API and other related Lambda funct
 
 [API Overview](api-overview)
 
-[DMP Versioning](DMP-ID-Versioning)
+[DMP Versioning](DMP-Versioning)
 
 [Harvesting Related Works and Funding Information](Harvesting-Related-Works)
 
