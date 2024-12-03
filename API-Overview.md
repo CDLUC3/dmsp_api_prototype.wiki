@@ -14,6 +14,7 @@
     - Create a DMP - `POST /dmps`
     - Update a DMP - `PUT /dmps/{dmp_id}`
     - Tombstone a DMP - `DELETE /dmps/{dmp_id}`
+    - Download all DMP metadata as JSONL - `GET /dmps/downloads`
   - [DMP Narrative PDF Support](#narrative-support)
     - Upload Narrative PDF - `POST /narratives`
   - [Funder Award/Grant Search](#funder-award-search)
@@ -187,6 +188,17 @@ Tombstone the specified DMP ID
 - Successful Response Code: 200
 
 A successful response will include the full DMP ID metadata. 
+
+See [the DMP ID examples](#examples-of-dmp-json-metadata) below for an example response.
+
+### GET api.dmphub.uc3[env].cdlib.net/dmps/downloads
+
+High level DMP metadata is compiled and stored in JSONL files each Saturday. 
+
+- Required Scope: `https://api.dmphub.uc3[env].cdlib.net/[env].transfer-data`
+- Successful Response Code: 200
+
+A successful response will include the high level metadata DMP IDs you have access to. 
 
 See [the DMP ID examples](#examples-of-dmp-json-metadata) below for an example response.
 
@@ -398,6 +410,36 @@ The following is an example of the bare minimum amount of metadata needed for a 
       }
     ]
   }
+}
+```
+
+The following is an example of the high level DMP ID metadata available from the `GET dmps/downloads` endpoint:
+```
+{
+  "PK":"DMP#doi.org/10.48321/D1J31B",
+  "SK":"METADATA",
+  "dmp_id": "doi.org/10.48321/D1J31B",
+  "created": "2022-10-14",
+  "modified": "2023-08-14",
+  "registered": "2022-10-14",
+  "title": "Example Data Management Plan",
+  "description": "Example DMP abstract",
+  "narrative_url": "https://example.com/narratives/993243e943f146cf.pdf",
+  "visibility": "public",
+  "featured": "1",
+  "project_start": "2022-10-03",
+  "project_end": "2027-10-01"
+  "people": ["jane doe","jdoe@example.com"],
+  "people_ids": ["0000-0000-0000-0000"],
+  "affiliations": ["johns hopkins university"],
+  "affiliation_ids": ["00za53h95"],
+  "funders": ["federation of american societies for experimental biology (faseb.org)"],
+  "funder_ids": ["01mh1c318"],
+  "grant_ids": ["12345],
+  "funder_opportunity_ids": ["OPP-1234567890"],
+  "funding_status": "planned",
+  "repos": ["Inter-university Consortium for Political and Social Research","NITRC"],
+  "repo_ids" ["https://www.icpsr.umich.edu/","r3d100010255","https://www.nitrc.org/"]
 }
 ```
 
