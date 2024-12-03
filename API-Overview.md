@@ -195,7 +195,7 @@ See [the DMP ID examples](#examples-of-dmp-json-metadata) below for an example r
 
 High level DMP metadata is compiled and stored in JSONL files each Saturday. 
 
-- Required Scope: `https://api.dmphub.uc3[env].cdlib.net/[env].transfer-data`
+- Required Scope: `https://api.dmphub.uc3[env].cdlib.net/[env].data-transfer`
 - Successful Response Code: 200
 
 A successful response will include the high level metadata DMP IDs you have access to. 
