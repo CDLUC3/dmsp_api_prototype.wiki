@@ -15,6 +15,7 @@
     - Update a DMP - `PUT /dmps/{dmp_id}`
     - Tombstone a DMP - `DELETE /dmps/{dmp_id}`
     - Download all DMP metadata as JSONL - `GET /dmps/downloads`
+    - Upload a file for processing - `PUT /dmps/uploads/`
   - [DMP Narrative PDF Support](#narrative-support)
     - Upload Narrative PDF - `POST /narratives`
   - [Funder Award/Grant Search](#funder-award-search)
@@ -198,9 +199,21 @@ High level DMP metadata is compiled and stored in JSONL files each Saturday.
 - Required Scope: `https://api.dmphub.uc3[env].cdlib.net/[env].data-transfer`
 - Successful Response Code: 200
 
-A successful response will include the high level metadata DMP IDs you have access to. 
+A successful response will include the high level metadata DMP IDs you have access to including pre-signed URLs that can be used to retrieve the files. 
 
 See [the DMP ID examples](#examples-of-dmp-json-metadata) below for an example response.
+
+### PUT api.dmphub.uc3[env].cdlib.net/dmps/uploads
+
+Retrieve an S3 pre-signed URL that will allow you to upload a file. This is used in scenarios where your system has an integration with the DMP Tool that cannot be handled by the normal REST API (e.g. batch processing large numbers of records). 
+
+- Required Scope: `https://api.dmphub.uc3[env].cdlib.net/[env].data-transfer`
+- Successful Response Code: 200
+
+A successful response will include the name of the file and the pre-signed URL.
+```
+{ "[clientName]-example_2024-11-21_1.json": "https://example.com/file?example=variable1" }
+``` 
 
 [<- Top](#table-of-contents)
 
