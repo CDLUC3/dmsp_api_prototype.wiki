@@ -165,7 +165,8 @@ Validates the DMP ID metadata.
 - Body: The should contain the DMP ID metadata see [the DMP ID examples](#examples-of-dmp-json-metadata) below for an example.
 - Successful Response Code: 200
 
-A successful response will include 'The JSON is valid' in the `items` array. An error will include detailed information about what was wrong with the JSON in the `errors` array
+A successful response will include 'The JSON is valid' in the `items` array. 
+An error will return a 400 code and will include detailed information about what was wrong with the JSON in the `errors` array
 
 ### PUT api.dmphub.uc3[env].cdlib.net/dmps/{dmp_id}
 
