@@ -31,8 +31,8 @@ There are 2 main categories of
 
 Please note that these Lambdas don't return a response. If a fatal error occurs, the email address defined in the `/uc3/dmp/hub/[env]/AdminEmail` SSM parameter is sent a message with the error details. The admin can then check the logs for more information.
 
-- **DmpIndexer**
-- **DataCiteHarvester**
+- **ROR Harvester** Runs monthly to fetch the latest ROR information. Used to populate the affiliation table within the DMP Tool
+
 
 #### EZID Publisher
 The publisher function manages interaction with the [EZID system](https://ezid.cdlib.org/doc/apidoc.html) which we use to register our DMP IDs (aka DOIs). The DMPHub preassigns its own DMP ID values using the shoulder stored in the SSM parameter store (e.g. shoulder: '10.12345' and a randomly generated id like 'ABC123z9' would result in a DMP ID of `https://doi.org/10.12345/ABC123z9`).
